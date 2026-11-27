@@ -160,4 +160,8 @@ Let me know if you'd like any more modifications! 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/SwastiKoder/LeetCode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0197-rising-temperature](https://github.com/SwastiKoder/LeetCode/tree/main/0197-rising-temperature/) | Easy |
 <!---LeetCode Topics End-->
