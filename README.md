@@ -164,4 +164,5 @@ Let me know if you'd like any more modifications! 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0197-rising-temperature](https://github.com/SwastiKoder/LeetCode/tree/main/0197-rising-temperature/) | Easy |
+| [1661-average-time-of-process-per-machine](https://github.com/SwastiKoder/LeetCode/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 <!---LeetCode Topics End-->
